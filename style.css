@@ -1,0 +1,13 @@
+@font-face { font-family: 'Passion One'; src: url('PassionOne_700Bold.ttf'); font-weight: 700; font-display: swap; }
+@font-face { font-family: Rubik; src: url('Rubik_400Regular.ttf'); font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #deddd8; color: #27252f; font: 17px/1.6 Rubik, system-ui, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+h1, h2 { font-family: 'Passion One', Impact, sans-serif; line-height: 1.05; text-wrap: balance; }
+h1 { font-size: clamp(42px, 9vw, 64px); margin: 20px 0 16px; }
+h2 { font-size: 28px; margin: 40px 0 8px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+a { color: #4f3f95; }
+img { width: 88px; height: 88px; border-radius: 20px; display: block; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid #c3c1ba; color: #5d5a66; font-size: 15px; }
